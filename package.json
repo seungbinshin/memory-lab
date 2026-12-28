@@ -1,0 +1,13 @@
+{
+  "name": "memory-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24.15.0 <25"},
+  "scripts": {
+    "start": "node server/start.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node tools/build.mjs",
+    "coverage:pack": "node tools/coverage.mjs"
+  }
+}

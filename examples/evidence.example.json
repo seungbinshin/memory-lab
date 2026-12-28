@@ -1,0 +1,37 @@
+{
+  "courseVersion": "1.0",
+  "sources": [
+    {
+      "id": "cuda-bpg",
+      "title": "NVIDIA CUDA C++ Best Practices Guide (공개 자료 요약)",
+      "revision": "12.9.1",
+      "generation": "generic",
+      "status": "approved",
+      "validFrom": "2026-01-01T00:00:00.000Z",
+      "validUntil": "2030-01-01T00:00:00.000Z",
+      "groups": ["pilot"],
+      "chunks": [
+        {
+          "id": "width-basic-1",
+          "locator": "§8.2.1–8.2.2, Theoretical Bandwidth Calculation / Effective Bandwidth Calculation",
+          "text": "동시에 데이터를 전송하는 핀 수가 인터페이스의 데이터 폭이다. 핀당 전송률이 같으면 데이터 폭이 넓을수록 한 번에 더 많은 비트를 전송한다. 이론 최대 대역폭(GB/s)은 데이터 폭(bit)과 핀당 전송률(Gb/s)의 곱을 8로 나눈 값이다. 폭이 두 배이면 이론 최대 대역폭도 두 배다. 이 식으로 실제 처리량이나 개별 요청의 지연 시간을 확정할 수 없다."
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "skillId": "width",
+      "itemIndex": 0,
+      "generation": "generic",
+      "status": "approved",
+      "refs": [
+        {
+          "sourceId": "cuda-bpg",
+          "revision": "12.9.1",
+          "chunkId": "width-basic-1"
+        }
+      ]
+    }
+  ]
+}
